@@ -1,6 +1,6 @@
 <img src="preview/d1.webp" width="100%">   
 
-<img src="https://img.shields.io/badge/Yojee-7678ed?style=for-the-badge" width="40%" alt="Yojee">
+# Personal `Yojee` site.
 
 Features 🧼   
 
@@ -12,9 +12,8 @@ Features 🧼
 - 100% Lighthouse Performance   
 
 #### Tech Stack   
-```
+
 Bun | Vite | Biome | Tailwind CSS | Vanilla JS
-```   
 
 #### Commands
 
